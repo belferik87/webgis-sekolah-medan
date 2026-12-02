@@ -1,0 +1,173 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SD Contoh 01 Medan Baru",
+    "jenjang": "SD"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.66,
+     3.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SD Contoh 02 Medan Petisah",
+    "jenjang": "SD"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.665,
+     3.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SD Contoh 03 Medan Johor",
+    "jenjang": "SD"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.67,
+     3.54
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SD Contoh 04 Medan Timur",
+    "jenjang": "SD"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.695,
+     3.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SD Contoh 05 Medan Sunggal",
+    "jenjang": "SD"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.62,
+     3.58
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SMP Contoh 01 Medan Kota",
+    "jenjang": "SMP"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.69,
+     3.575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SMP Contoh 02 Medan Helvetia",
+    "jenjang": "SMP"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.635,
+     3.605
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SMP Contoh 03 Medan Tuntungan",
+    "jenjang": "SMP"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.615,
+     3.525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SMP Contoh 04 Medan Perjuangan",
+    "jenjang": "SMP"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.705,
+     3.61
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SMA Contoh 01 Medan Polonia",
+    "jenjang": "SMA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.675,
+     3.565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SMA Contoh 02 Medan Selayang",
+    "jenjang": "SMA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.645,
+     3.555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nama": "SMA Contoh 03 Medan Area",
+    "jenjang": "SMA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7,
+     3.585
+    ]
+   }
+  }
+ ]
+}
